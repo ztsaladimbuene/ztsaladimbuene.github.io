@@ -1,0 +1,16 @@
+```{=html}
+<div class="list">
+<% for (const item of items) { %>
+<% const yr = item.date ? String(item.date).substring(0, 4) : ""; %>
+<div class="pub" <%= metadataAttrs(item) %>>
+  <div class="pub-title"><a href="<%- item.path %>" class="listing-title"><%= item.title %></a></div>
+  <div class="pub-meta">
+    <% const au = String(item.authors); const k = au.indexOf("Tsala Dimbuene Z"); %><span class="listing-authors"><% if (k >= 0) { %><%= au.substring(0, k) %><strong>Tsala Dimbuene Z</strong><%= au.substring(k + 16) %><% } else { %><%= au %><% } %></span><%= au.endsWith(".") ? "" : "." %> <em><%= item.venue %></em>, <%= yr %>.
+    <% if (item.type && item.type !== "Journal article" && item.type !== "Article") { %><span class="pub-tag"><%= item.type %></span><% } %>
+    <% for (const c of (item.categories || [])) { %><span class="pub-tag listing-category" onclick="window.quartoListingCategory('<%=utils.b64encode(c)%>'); return false;"><%= c %></span><% } %>
+  </div>
+</div>
+<% } %>
+</div>
+
+```

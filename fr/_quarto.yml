@@ -1,0 +1,65 @@
+# ---------------------------------------------------------------
+# Site personnel de Zacharie Tsala Dimbuene : version française
+# Construit dans ../_site/fr. Commande (depuis le dossier du site) :
+#   quarto render && quarto render fr
+# ---------------------------------------------------------------
+project:
+  type: website
+  output-dir: ../_site/fr
+  resources:
+    - images/
+
+lang: fr
+
+website:
+  title: "Zacharie Tsala Dimbuene"
+  description: "Démographe. Analyses infranationales de la fécondité, de la santé et de l'éducation en Afrique subsaharienne, avec des méthodes reproductibles."
+  # Adresse GitHub Pages gratuite. Avec un domaine, remplacer ici (par ex. https://zachariedimbuene.com/fr)
+  site-url: "https://ztsaladimbuene.github.io/fr"
+  favicon: images/favicon.svg
+  open-graph: true
+  page-navigation: false
+  back-to-top-navigation: true
+  navbar:
+    title: "Zacharie Tsala Dimbuene"
+    left:
+      - href: recherche.qmd
+        text: Recherche
+      - href: publications.qmd
+        text: Publications
+      - href: enseignement.qmd
+        text: Enseignement
+      - href: conseil.qmd
+        text: Conseil
+      - href: videos.qmd
+        text: Vidéos
+      - href: cv.qmd
+        text: CV
+    right:
+      - href: ../index.html
+        text: English
+        aria-label: "English version"
+      - icon: envelope
+        href: "mailto:zacharie.dimbuene@unikin.ac.cd"
+        aria-label: Courriel
+      - text: "ORCID"
+        href: "https://orcid.org/0000-0002-7977-1689"
+      # À décommenter quand vous avez l'adresse
+      # - icon: youtube
+      #   href: "https://www.youtube.com/@YOUR-CHANNEL"
+      # - icon: linkedin
+      #   href: "https://www.linkedin.com/in/YOUR-PROFILE"
+      - icon: github
+        href: "https://github.com/ztsaladimbuene"
+        aria-label: GitHub
+  page-footer:
+    left: "© 2026 Zacharie Tsala Dimbuene"
+    right: "Réalisé avec [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme:
+      light: [cosmo, ../styles.scss]
+    toc: false
+    smooth-scroll: true
+    link-external-newwindow: true

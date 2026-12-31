@@ -1,0 +1,49 @@
+---
+title: "Enseignement"
+description: "Cours, encadrement et ressources pédagogiques gratuites."
+---
+
+J'enseigne à l'École Supérieure de Planification et de Développement (ESPD), Université de Kinshasa, et j'ai aussi enseigné à l'Université d'Ottawa et à l'Université de Montréal. Mon objectif : que les étudiants sachent analyser eux-mêmes de vraies données d'enquête, des fichiers bruts jusqu'à un rapport reproductible.
+
+## Cours à l'Université de Kinshasa
+
+::: {.cards}
+::: {.card-box}
+### Mathématiques appliquées et statistique
+Master 1. Probabilités, inférence et régression pour les sciences de la population.
+<!-- À FAIRE : ajouter un lien vers le plan de cours ou les diapositives -->
+:::
+::: {.card-box}
+### Analyse démographique
+Taux, standardisation, tables de mortalité, mesures de la fécondité et de la mortalité, décomposition.
+:::
+::: {.card-box}
+### Théorie et pratique de l'échantillonnage
+Plans de sondage, pondérations, grappes et strates, estimation avec les données EDS et MICS.
+:::
+:::
+
+## Encadrement
+
+J'encadre des mémoires de master et des thèses de doctorat en démographie et en santé des populations. Les étudiants intéressés par la fécondité, la santé de l'enfant ou l'analyse infranationale avec les données EDS, MICS ou de recensement peuvent m'écrire avec une idée de recherche d'une page.
+
+## Ressources gratuites
+
+::: {.cards}
+::: {.card-box}
+### Modèle d'analyse infranationale des EDS
+Un projet Quarto et R prêt à l'emploi qui transforme une enquête EDS en estimations provinciales, cartes et rapport Word/PDF, avec un guide de démarrage et un guide GitHub pour débutants.
+<!-- À FAIRE : remplacer par le lien GitHub ou Zenodo une fois public -->
+*Lien de téléchargement bientôt disponible.*
+:::
+::: {.card-box}
+### Tutoriels vidéo
+Vidéos explicatives et tutoriels de méthodes sur ma chaîne YouTube. [Voir les vidéos](videos.qmd)
+:::
+:::
+
+## Renforcement des capacités
+
+- **Programme AfRes-Data (2022–2024)** : co-conception d'un programme de renforcement des capacités en recherche et en utilisation des données pour les chercheurs africains en population ; conception du volet mentorat et formation des mentors.
+- **Centres de données de recherche, Statistique Canada** : appui aux écoles de formation des chercheurs utilisant les microdonnées de recensements et d'enquêtes.
+- **Formations courtes sur demande** : analyse d'enquêtes avec R, analyse spatiale et rapports reproductibles avec Quarto, en ligne ou sur place, en français ou en anglais. [Me contacter](conseil.qmd)

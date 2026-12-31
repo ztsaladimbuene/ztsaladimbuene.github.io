@@ -1,0 +1,19 @@
+---
+title: "Publications"
+description: "Articles évalués par les pairs, chapitres d'ouvrages, prépublications et rapports."
+listing:
+  id: pubs
+  contents: pubs_fr.yml
+  template: _pub.ejs
+  sort: "date desc"
+  categories: true
+  filter-ui: true
+  sort-ui: false
+  page-size: 100
+  date-format: "YYYY"
+---
+
+Cliquez sur un thème à droite pour filtrer la liste, ou cherchez un mot. Chaque titre renvoie à l'article par son DOI. Les titres sont dans la langue de publication. Téléchargez la liste au format [BibTeX](../files/publications.bib), ou consultez mon [profil ORCID](https://orcid.org/0000-0002-7977-1689).
+
+::: {#pubs}
+:::

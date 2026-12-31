@@ -1,0 +1,74 @@
+# ---------------------------------------------------------------
+# Personal website of Zacharie Tsala Dimbuene: English site
+# The French site lives in fr/ and has its own fr/_quarto.yml.
+# Build both with:  quarto render && quarto render fr
+# ---------------------------------------------------------------
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "!fr/"
+    - "!README.md"
+  resources:
+    - files/
+    - images/
+
+lang: en
+
+website:
+  title: "Zacharie Tsala Dimbuene"
+  description: "Demographer. Subnational analysis of fertility, health and education in sub-Saharan Africa, with reproducible methods."
+  # Free GitHub Pages address. If you buy a domain, replace it here (e.g. https://zachariedimbuene.com)
+  site-url: "https://ztsaladimbuene.github.io"
+  favicon: images/favicon.svg
+  open-graph: true
+  page-navigation: false
+  back-to-top-navigation: true
+  navbar:
+    title: "Zacharie Tsala Dimbuene"
+    left:
+      - href: research.qmd
+        text: Research
+      - href: publications.qmd
+        text: Publications
+      - href: teaching.qmd
+        text: Teaching
+      - href: consulting.qmd
+        text: Consulting
+      - href: videos.qmd
+        text: Videos
+      - href: cv.qmd
+        text: CV
+    right:
+      - href: fr/index.html
+        text: Français
+        aria-label: "Version française"
+      - icon: envelope
+        href: "mailto:zacharie.dimbuene@unikin.ac.cd"
+        aria-label: Email
+      - text: "ORCID"
+        href: "https://orcid.org/0000-0002-7977-1689"
+      # TODO: uncomment each line once you have the address
+      # - icon: youtube
+      #   href: "https://www.youtube.com/@YOUR-CHANNEL"
+      #   aria-label: YouTube
+      # - icon: linkedin
+      #   href: "https://www.linkedin.com/in/YOUR-PROFILE"
+      #   aria-label: LinkedIn
+      - icon: github
+        href: "https://github.com/ztsaladimbuene"
+        aria-label: GitHub
+  page-footer:
+    left: "© 2026 Zacharie Tsala Dimbuene"
+    right: "Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme:
+      light: [cosmo, styles.scss]
+    toc: false
+    smooth-scroll: true
+    link-external-newwindow: true
+    include-in-header:
+      text: '<meta name="author" content="Zacharie Tsala Dimbuene">'

@@ -1,0 +1,21 @@
+---
+title: "Publications"
+description: "Peer-reviewed articles, book chapters, preprints and reports."
+listing:
+  id: pubs
+  contents: publications.yml
+  template: _pub.ejs
+  sort: "date desc"
+  categories: true
+  filter-ui: true
+  sort-ui: false
+  page-size: 100
+  date-format: "YYYY"
+  field-display-names:
+    venue: "Journal"
+---
+
+Click a theme on the right to filter the list, or search by word. Each title links to the paper through its DOI. Download the full list as [BibTeX](files/publications.bib), or see my [ORCID record](https://orcid.org/0000-0002-7977-1689).
+
+::: {#pubs}
+:::

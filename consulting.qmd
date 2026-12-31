@@ -1,0 +1,58 @@
+---
+title: "Consulting"
+subtitle: "Data for Decisions"
+description: "Subnational demographic and health analysis, data assessments and training for governments, UN agencies, foundations and NGOs."
+---
+
+I help governments and partners see **where, inside a country, a problem is concentrated**, using existing survey, census and administrative data. Every assignment comes with its reproducible code and a report in Word and PDF, so your team keeps the analysis and can update it when new data arrive. I work in English and French, across francophone and anglophone Africa.
+
+## Services
+
+::: {.cards}
+::: {.card-box}
+### Subnational estimates
+Province or district estimates with uncertainty (including small-area models), maps, hotspot analysis and a policy brief.
+:::
+::: {.card-box}
+### Thematic survey analysis
+In-depth DHS, MICS or census analysis on fertility, child health, nutrition, HIV or gender-based violence, with trends and inequalities.
+:::
+::: {.card-box}
+### Data-system assessments
+Reviews of national survey and census data: quality, gaps after the changes to the DHS Program, and options for the future.
+:::
+::: {.card-box}
+### Training
+Three- to five-day courses: survey analysis in R, spatial analysis and reproducible reporting with Quarto.
+:::
+::: {.card-box}
+### Data products
+Provincial factsheets or dashboards that are updated from new data.
+:::
+:::
+
+## Why work with me
+
+- **Experience at a national statistical office**: more than 15 years at Statistics Canada, working on censuses, surveys, record linkage, confidentiality and quality standards.
+- **Knowledge of the African context**: Professor at the University of Kinshasa; formerly at APHRC, Nairobi; peer-reviewed subnational work on the DRC.
+- **Reproducible by design**: pre-analysis plans, versioned code and transparent methods.
+- **Bilingual**: English and French.
+
+## Selected experience
+
+| Years | Client or role | Work |
+|:---|:---|:---|
+| 2022–2024 | AfRes-Data programme | Curriculum designer, trainer and mentor for African population scientists |
+| 2015–2016 | APHRC, Nairobi | Led an urban health statistics platform built on DHS data; designed sampling plans; trained staff |
+| 2013 | UNFPA, New York | Assessment of data systems on gender-based and conflict-related sexual violence in the DRC, Kenya and Somalia |
+| 2007–2008 | Commission scolaire de Montréal | Monitoring and evaluation: indicators, sampling plans, survey tools and annual evaluation reports |
+
+: {tbl-colwidths="[13,27,60]"}
+
+<!-- TODO: add assignments as they are completed, only where the client agrees to be named -->
+
+## Start a conversation
+
+Tell me about your question and the data you have. A first 30-minute call is free.
+
+[Email me](mailto:zacharie.dimbuene@unikin.ac.cd?subject=Consulting%20enquiry){.btn .btn-primary}

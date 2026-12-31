@@ -1,0 +1,62 @@
+---
+title: "Research"
+description: "Research themes, methods and current projects."
+---
+
+My research uses household surveys, censuses and administrative data to measure how fertility, health and well-being differ between social groups and between places, with a focus on the Democratic Republic of the Congo (DRC) and sub-Saharan Africa. I care about estimates that are useful to decision-makers: at the level of provinces and districts, with honest uncertainty, and produced by code that anyone can rerun.
+
+## Themes
+
+::: {.cards}
+::: {.card-box}
+### Fertility and reproductive health
+Education and fertility, high-risk fertility behaviours, unmet need for contraception, the demographic dividend.
+:::
+::: {.card-box}
+### Child and maternal health, nutrition
+Child growth and malnutrition, anaemia, vaccination coverage and its inequalities, obesity among women.
+:::
+::: {.card-box}
+### HIV and sexual health
+Spatial patterns of HIV, young people's sexual behaviour, measurement of sexual-network indicators.
+:::
+::: {.card-box}
+### Gender-based violence
+Polygyny, education and intimate partner violence; subnational and multilevel estimates.
+:::
+::: {.card-box}
+### Global health metrics
+Expert collaborator in the Global Burden of Disease study since 2013.
+:::
+::: {.card-box}
+### Data systems
+Data quality, record linkage and confidentiality; the future of survey data after the changes to the DHS Program.
+:::
+:::
+
+## Methods
+
+- Design-based survey analysis (DHS, MICS, censuses) and record linkage
+- Standardisation and decomposition (direct, indirect, Das Gupta–Shapley)
+- Multilevel, spatial and small-area models
+- G-computation and marginal effects
+- Reproducible workflows in R and Quarto, with pre-analysis plans
+
+## Current work
+
+<!-- Keep this list to topics. Do not post unpublished results. -->
+
+- Standardised effects of women's education on fertility in the DRC, nationally and by province, 2007–2024
+- Education and the age pattern of fertility in the DRC and Niger
+- Change in child anaemia across the 26 provinces of the DRC, 2013–14 to 2023–24
+- Spatial analysis of HIV in the DRC
+
+## Publications
+
+48 publications indexed by Crossref, including 42 journal articles. See the [full list](publications.qmd), or my [ORCID record](https://orcid.org/0000-0002-7977-1689).
+
+<!-- TODO: add your Google Scholar link here once you have it -->
+
+## Open science
+
+Data, code and replication packages for my papers are deposited on Zenodo and GitHub where data licences allow. DHS microdata cannot be redistributed; each package explains how to obtain the data from the [DHS Program](https://dhsprogram.com).

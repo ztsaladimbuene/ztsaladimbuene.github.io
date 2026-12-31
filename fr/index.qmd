@@ -1,0 +1,53 @@
+---
+pagetitle: "Zacharie Tsala Dimbuene · Démographe"
+description: "Démographe et professeur à l'Université de Kinshasa. Données infranationales sur la fécondité, la santé et l'éducation en Afrique subsaharienne."
+title-block-style: none
+---
+
+::: {.hero}
+<!-- À FAIRE : remplacer images/profile.svg par votre photo (carrée, au moins 400 × 400 px) -->
+![](images/profile.svg){fig-alt="Portrait de Zacharie Tsala Dimbuene"}
+
+::: {.intro}
+# Zacharie Tsala Dimbuene, PhD
+
+[Démographe. Je montre où, à l'intérieur d'un pays, se concentrent les problèmes de fécondité et de santé, avec des estimations fiables et un code que chacun peut relancer.]{.tagline}
+
+Professeur à l'École Supérieure de Planification et de Développement (ESPD), Université de Kinshasa. Ancien analyste principal à Statistique Canada (2009–2026) et ancien chercheur associé à l'African Population and Health Research Center (APHRC), Nairobi.
+
+::: {.btn-row}
+[Recherche](recherche.qmd){.btn .btn-primary}
+[Travailler avec moi](conseil.qmd){.btn .btn-outline-primary}
+[CV](cv.qmd){.btn .btn-outline-secondary}
+:::
+:::
+:::
+
+```{=html}
+<div class="doors">
+<a class="door" href="recherche.html"><strong>Recherche</strong><span>Fécondité, santé de l'enfant, VIH et violences basées sur le genre en RDC et en Afrique subsaharienne, aux niveaux national et provincial.</span></a>
+<a class="door" href="enseignement.html"><strong>Enseignement</strong><span>Analyse démographique, échantillonnage et statistique à l'Université de Kinshasa ; outils gratuits pour analyser les données EDS.</span></a>
+<a class="door" href="conseil.html"><strong>Conseil</strong><span>Estimations infranationales, analyses d'enquêtes et de recensements, évaluations de données et formation, en français et en anglais.</span></a>
+<a class="door" href="videos.html"><strong>Vidéos</strong><span><em>Africa Explained</em> : de courtes vidéos fondées sur les données, sur la population, la santé et le développement de l'Afrique.</span></a>
+</div>
+```
+
+## En bref
+
+::: {.facts}
+- PhD en démographie, Université de Montréal (2010)
+- Plus de 20 ans d'expérience des recensements, enquêtes auprès des ménages et données administratives
+- Articles évalués par les pairs dans *PLOS One*, *BMJ Open*, *Scientific Reports*, *The Lancet Global Health*, etc.
+- Éditeur académique, *PLOS One* et revues BMC
+- Président du panel scientifique de l'UEPA sur la dynamique de la population et le changement climatique en Afrique
+- Bilingue : français et anglais
+:::
+
+## Actualités
+
+<!-- Une ligne par élément, la plus récente en premier. Gardez 4 à 6 éléments. -->
+
+- **2026** : Nouvel article dans *Global Health Action* sur l'écart de couverture vaccinale complète entre ménages pauvres et non pauvres en RDC, 2013–14 à 2023–24. [Lire](https://doi.org/10.1080/16549716.2026.2763877)
+- **2026** : Nouveaux articles dans *PLOS One* (malnutrition de l'enfant en RDC) et *BMJ Public Health* (regrouper ou non les données EDS en Afrique centrale). [Toutes les publications](publications.qmd)
+<!-- À FAIRE quand l'épisode 1 est en ligne : - **[Mois 2027]** : Premier épisode d'*Africa Explained*, sur la structure par âge de l'Afrique. [Regarder](videos.qmd) -->
+- **2025** : Nommé président du panel scientifique de l'UEPA sur la dynamique de la population et le changement climatique en Afrique.

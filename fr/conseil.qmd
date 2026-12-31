@@ -1,0 +1,58 @@
+---
+title: "Conseil"
+subtitle: "Data for Decisions"
+description: "Analyses démographiques et de santé infranationales, évaluations de données et formation pour les gouvernements, agences des Nations Unies, fondations et ONG."
+---
+
+J'aide les gouvernements et leurs partenaires à voir **où, à l'intérieur d'un pays, un problème se concentre**, à partir des données d'enquêtes, de recensements et administratives existantes. Chaque mission est livrée avec son code reproductible et un rapport Word et PDF : votre équipe garde l'analyse et peut la mettre à jour quand de nouvelles données arrivent. Je travaille en français et en anglais, en Afrique francophone et anglophone.
+
+## Services
+
+::: {.cards}
+::: {.card-box}
+### Estimations infranationales
+Estimations par province ou district avec leur incertitude (y compris modèles sur petits domaines), cartes, points chauds et note de politique.
+:::
+::: {.card-box}
+### Analyses thématiques d'enquêtes
+Analyses approfondies des EDS, MICS ou recensements sur la fécondité, la santé de l'enfant, la nutrition, le VIH ou les violences basées sur le genre, avec tendances et inégalités.
+:::
+::: {.card-box}
+### Évaluation des systèmes de données
+Examen des données nationales d'enquêtes et de recensements : qualité, lacunes après les changements du programme EDS, options pour l'avenir.
+:::
+::: {.card-box}
+### Formation
+Cours de trois à cinq jours : analyse d'enquêtes avec R, analyse spatiale et rapports reproductibles avec Quarto.
+:::
+::: {.card-box}
+### Produits de données
+Fiches provinciales ou tableaux de bord mis à jour à partir des nouvelles données.
+:::
+:::
+
+## Pourquoi travailler avec moi
+
+- **Expérience d'un institut national de statistique** : plus de 15 ans à Statistique Canada (recensements, enquêtes, couplage d'enregistrements, confidentialité et normes de qualité).
+- **Connaissance du contexte africain** : professeur à l'Université de Kinshasa ; ancien de l'APHRC (Nairobi) ; travaux publiés sur les provinces de la RDC.
+- **Reproductible par conception** : plans d'analyse préenregistrés, code versionné, méthodes transparentes.
+- **Bilingue** : français et anglais.
+
+## Expériences choisies
+
+| Années | Client ou rôle | Travail |
+|:---|:---|:---|
+| 2022–2024 | Programme AfRes-Data | Concepteur de curriculum, formateur et mentor pour des chercheurs africains en population |
+| 2015–2016 | APHRC, Nairobi | Direction d'une plateforme de statistiques de santé urbaine fondée sur les EDS ; plans d'échantillonnage ; formation du personnel |
+| 2013 | UNFPA, New York | Évaluation des systèmes de données sur les violences sexuelles basées sur le genre et liées aux conflits en RDC, au Kenya et en Somalie |
+| 2007–2008 | Commission scolaire de Montréal | Suivi et évaluation : indicateurs, plans d'échantillonnage, questionnaires et rapports annuels d'évaluation |
+
+: {tbl-colwidths="[13,27,60]"}
+
+<!-- À FAIRE : ajouter les missions terminées, seulement si le client accepte d'être nommé -->
+
+## Prendre contact
+
+Parlez-moi de votre question et des données dont vous disposez. Un premier appel de 30 minutes est gratuit.
+
+[M'écrire](mailto:zacharie.dimbuene@unikin.ac.cd?subject=Demande%20de%20conseil){.btn .btn-primary}

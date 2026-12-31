@@ -1,0 +1,53 @@
+---
+pagetitle: "Zacharie Tsala Dimbuene · Demographer"
+description: "Demographer and Professor at the University of Kinshasa. Subnational evidence on fertility, health and education in sub-Saharan Africa."
+title-block-style: none
+---
+
+::: {.hero}
+<!-- TODO: replace images/profile.svg with your photo (square, at least 400 × 400 px), e.g. images/profile.jpg, and change the line below -->
+![](images/profile.svg){fig-alt="Portrait of Zacharie Tsala Dimbuene"}
+
+::: {.intro}
+# Zacharie Tsala Dimbuene, PhD
+
+[Demographer. I show where, inside a country, fertility and health problems are concentrated, with estimates people can trust and code they can rerun.]{.tagline}
+
+Professor at the School of Population and Development Sciences (ESPD), University of Kinshasa. Formerly Senior Analyst at Statistics Canada (2009–2026) and Associate Research Scientist at the African Population and Health Research Center (APHRC), Nairobi.
+
+::: {.btn-row}
+[Research](research.qmd){.btn .btn-primary}
+[Work with me](consulting.qmd){.btn .btn-outline-primary}
+[CV](cv.qmd){.btn .btn-outline-secondary}
+:::
+:::
+:::
+
+```{=html}
+<div class="doors">
+<a class="door" href="research.html"><strong>Research</strong><span>Fertility, child health, HIV and gender-based violence in the DRC and sub-Saharan Africa, at national and provincial levels.</span></a>
+<a class="door" href="teaching.html"><strong>Teaching</strong><span>Demographic analysis, sampling and statistics at the University of Kinshasa; free tools for analysing DHS data.</span></a>
+<a class="door" href="consulting.html"><strong>Consulting</strong><span>Subnational estimates, survey and census analysis, data assessments and training, in English and French.</span></a>
+<a class="door" href="videos.html"><strong>Videos</strong><span><em>Africa Explained</em>: short, evidence-based explainers on Africa's population, health and development.</span></a>
+</div>
+```
+
+## At a glance
+
+::: {.facts}
+- PhD in Demography, Université de Montréal (2010)
+- More than 20 years with censuses, household surveys and administrative data
+- Peer-reviewed articles in *PLOS One*, *BMJ Open*, *Scientific Reports*, *The Lancet Global Health* and others
+- Academic Editor, *PLOS One* and BMC journals
+- Chair, UAPS Scientific Panel on Population Dynamics and Climate Change in Africa
+- Bilingual: English and French
+:::
+
+## News
+
+<!-- Add one line per item, newest first. Keep 4 to 6 items. -->
+
+- **2026**: New paper in *Global Health Action* on the gap in full vaccination coverage between poor and non-poor households in the DRC, 2013–14 to 2023–24. [Read it](https://doi.org/10.1080/16549716.2026.2763877)
+- **2026**: New papers in *PLOS One* (child malnutrition in the DRC) and *BMJ Public Health* (pooling DHS data across Central Africa). [All publications](publications.qmd)
+<!-- TODO once Episode 1 is online: - **[Month 2027]**: First episode of *Africa Explained*, on Africa's changing age structure. [Watch](videos.qmd) -->
+- **2025**: Appointed Chair of the UAPS Scientific Panel on Population Dynamics and Climate Change in Africa.

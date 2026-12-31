@@ -1,0 +1,31 @@
+---
+title: "Vidéos"
+subtitle: "Africa Explained"
+description: "Vidéos explicatives fondées sur les données, sur la population, la santé et le développement de l'Afrique."
+---
+
+*Africa Explained* est une série de courtes vidéos sur la population, la santé et le développement de l'Afrique. Chaque épisode part de données publiées (Nations Unies, EDS, recensements), montre les chiffres et explique ce qu'ils signifient pour la planification. Les sources figurent dans la description de chaque vidéo. Les épisodes sont en anglais.
+
+<!-- À FAIRE : mettre l'adresse de votre chaîne ici et dans _quarto.yml -->
+<!-- [S'abonner sur YouTube](https://www.youtube.com/@YOUR-CHANNEL){.btn .btn-primary} -->
+
+## Épisode 1 : Près de 4 Africains sur 10 sont des enfants. Pourquoi c'est important
+
+La population de l'Afrique devrait passer d'environ 1,5 milliard en 2024 à près de 2,5 milliards en 2050. Mais la composition d'une population (enfants, adultes d'âge actif, personnes âgées) détermine les besoins d'un pays. L'épisode lit la pyramide des âges de l'Afrique, explique le dividende démographique et compare la RD Congo et l'Afrique du Sud. Source : Nations Unies, World Population Prospects 2024.
+
+<!--
+À FAIRE : quand la vidéo est en ligne, supprimer la note ci-dessous, remplacer VIDEO_ID par le code
+après « watch?v= » dans l'adresse YouTube, puis retirer les marques de commentaire autour du bloc vidéo.
+
+::: {.video-wrap}
+<iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" title="Africa Explained, épisode 1" allowfullscreen loading="lazy"></iframe>
+:::
+-->
+
+::: {.placeholder-note}
+La vidéo apparaîtra ici dès sa publication.
+:::
+
+## Prochainement
+
+- **Data for Decisions** : une série sur l'analyse des données EDS, de l'ouverture des fichiers aux cartes provinciales, avec le modèle gratuit présenté à la page [Enseignement](enseignement.qmd).

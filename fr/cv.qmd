@@ -1,0 +1,57 @@
+---
+title: "Curriculum vitae"
+description: "Formation, postes, services à la profession et publications choisies."
+---
+
+<!-- À FAIRE : déposer les CV PDF dans files/cv/ sous ces noms, puis retirer les marques de commentaire
+[Télécharger le CV (français, PDF)](../files/cv/CV_Tsala_Dimbuene_FR.pdf){.btn .btn-primary}
+[Download CV (English, PDF)](../files/cv/CV_Tsala_Dimbuene_EN.pdf){.btn .btn-outline-primary}
+-->
+
+## Poste actuel
+
+**Professeur**, École Supérieure de Planification et de Développement (ESPD), Université de Kinshasa, RDC (depuis 1996)
+
+## Postes antérieurs
+
+| Années | Poste |
+|:---|:---|
+| 2021–2026 | Analyste principal, Centre des données sur la population et la santé, Statistique Canada, Ottawa |
+| 2017–2019 | Analyste principal, Division de la démographie et divisions de la statistique sociale, Statistique Canada |
+| 2015–2016 | Chercheur associé, African Population and Health Research Center (APHRC), Nairobi |
+| 2009–2021 | Analyste principal, Centre de données de recherche, Statistique Canada |
+| 2007–2008 | Responsable technique, suivi et évaluation, Commission scolaire de Montréal |
+
+: {tbl-colwidths="[16,84]"}
+
+## Formation
+
+| Année | Diplôme |
+|:---|:---|
+| 2021 | Microprogramme en évaluation, École nationale d'administration publique (ENAP), Canada |
+| 2010 | PhD en démographie, Université de Montréal, Canada |
+| 2003 | Master en démographie, Université catholique de Louvain, Belgique |
+| 1998 | Licence en démographie, Université de Kinshasa, RDC |
+
+: {tbl-colwidths="[16,84]"}
+
+## Services à la profession
+
+- Président, panel scientifique sur la dynamique de la population et le changement climatique en Afrique, Union pour l'étude de la population africaine (UEPA) (depuis 2025)
+- Éditeur académique, *PLOS One* et revues BMC
+- Collaborateur expert, étude Global Burden of Disease (depuis 2013)
+
+## Compétences
+
+R, Stata, SAS, SPSS · Quarto et rapports reproductibles · méthodes d'enquête et de recensement · couplage d'enregistrements · qualité et confidentialité des données · modèles multiniveaux, spatiaux et sur petits domaines · français et anglais
+
+## Publications choisies
+
+Titres dans la langue de publication.
+
+- Tsala Dimbuene Z, Mabanza Matondo S, Muleka Ilunga B, Sampasa-Kanyinga H. Changes in full vaccination coverage and in the gap between poor and non-poor households among children aged 12–23 months in the Democratic Republic of the Congo, 2013–14 to 2023–24: a comparison of two Demographic and Health surveys. *Global Health Action*, 2026. [doi:10.1080/16549716.2026.2763877](https://doi.org/10.1080/16549716.2026.2763877)
+- Tsala Dimbuene Z, Sampasa-Kanyinga H. Child malnutrition in the Democratic Republic of the Congo: a Bayesian Gaussian regression analysis using the 2023–24 Demographic and Health Survey. *PLOS One*, 2026. [doi:10.1371/journal.pone.0360056](https://doi.org/10.1371/journal.pone.0360056)
+- Tsala Dimbuene Z, Nyirenda ET, Kabore P, Kalinga J, Sidamo NB, Achaliwie F. Pooling data (or not): an empirical examination of the relationship between maternal education and child morbidity in Central Africa using Demographic and Health Surveys. *BMJ Public Health*, 2026. [doi:10.1136/bmjph-2026-004892](https://doi.org/10.1136/bmjph-2026-004892)
+- Tsala Dimbuene Z, Opoku Ahinkorah B, Amugsi DA. Polygyny and intimate partner violence among married women: sub-national estimates from a cross-sectional study in the Democratic Republic of the Congo. *PLOS Global Public Health*, 2025. [doi:10.1371/journal.pgph.0001645](https://doi.org/10.1371/journal.pgph.0001645)
+
+[Toutes les publications](publications.qmd)

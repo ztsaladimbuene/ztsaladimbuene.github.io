@@ -1,0 +1,60 @@
+---
+title: "Recherche"
+description: "Thèmes de recherche, méthodes et projets en cours."
+---
+
+Mes travaux utilisent les enquêtes auprès des ménages, les recensements et les données administratives pour mesurer comment la fécondité, la santé et le bien-être varient entre groupes sociaux et entre territoires, en particulier en République démocratique du Congo (RDC) et en Afrique subsaharienne. Je privilégie des estimations utiles aux décideurs : au niveau des provinces et des districts, avec une incertitude honnête, et produites par un code que chacun peut relancer.
+
+## Thèmes
+
+::: {.cards}
+::: {.card-box}
+### Fécondité et santé de la reproduction
+Éducation et fécondité, comportements féconds à haut risque, besoins non satisfaits en contraception, dividende démographique.
+:::
+::: {.card-box}
+### Santé maternelle et infantile, nutrition
+Croissance et malnutrition de l'enfant, anémie, couverture vaccinale et ses inégalités, obésité des femmes.
+:::
+::: {.card-box}
+### VIH et santé sexuelle
+Répartition spatiale du VIH, comportements sexuels des jeunes, mesure des indicateurs de réseaux sexuels.
+:::
+::: {.card-box}
+### Violences basées sur le genre
+Polygamie, éducation et violence conjugale ; estimations infranationales et multiniveaux.
+:::
+::: {.card-box}
+### Mesure de la santé mondiale
+Collaborateur expert de l'étude Global Burden of Disease depuis 2013.
+:::
+::: {.card-box}
+### Systèmes de données
+Qualité des données, couplage d'enregistrements et confidentialité ; l'avenir des données d'enquête après les changements du programme EDS (DHS).
+:::
+:::
+
+## Méthodes
+
+- Analyse d'enquêtes selon le plan de sondage (EDS, MICS, recensements) et couplage d'enregistrements
+- Standardisation et décomposition (directe, indirecte, Das Gupta–Shapley)
+- Modèles multiniveaux, spatiaux et d'estimation sur petits domaines
+- G-computation et effets marginaux
+- Flux de travail reproductibles en R et Quarto, avec plans d'analyse préenregistrés
+
+## Travaux en cours
+
+<!-- Sujets seulement. Ne publiez pas de résultats non publiés. -->
+
+- Effets standardisés de l'éducation des femmes sur la fécondité en RDC, au niveau national et par province, 2007–2024
+- Éducation et calendrier de la fécondité en RDC et au Niger
+- Évolution de l'anémie de l'enfant dans les 26 provinces de la RDC, 2013–14 à 2023–24
+- Analyse spatiale du VIH en RDC
+
+## Publications
+
+48 publications indexées par Crossref, dont 42 articles de revues. Voir la [liste complète](publications.qmd) ou mon [profil ORCID](https://orcid.org/0000-0002-7977-1689).
+
+## Science ouverte
+
+Les données, le code et les dossiers de réplication de mes articles sont déposés sur Zenodo et GitHub lorsque les licences le permettent. Les microdonnées EDS ne peuvent pas être redistribuées ; chaque dossier explique comment les obtenir auprès du [programme DHS](https://dhsprogram.com).

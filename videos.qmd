@@ -1,0 +1,31 @@
+---
+title: "Videos"
+subtitle: "Africa Explained"
+description: "Evidence-based explainers on Africa's population, health and development."
+---
+
+*Africa Explained* is a series of short videos on Africa's population, health and development. Each episode starts from published data (UN, DHS, censuses), shows the numbers, and says what they mean for planning. Sources are listed in every video description.
+
+<!-- TODO: put your channel address below and in _quarto.yml (navbar) -->
+<!-- [Subscribe on YouTube](https://www.youtube.com/@YOUR-CHANNEL){.btn .btn-primary} -->
+
+## Episode 1: Nearly 4 in 10 Africans are children. Here's why that matters
+
+Africa's population is projected to grow from about 1.5 billion in 2024 to nearly 2.5 billion by 2050. But who makes up a population (children, working-age adults, older people) shapes what a country needs. The episode reads Africa's population pyramid, explains the demographic dividend, and compares the DR Congo with South Africa. Source: UN World Population Prospects 2024.
+
+<!--
+TODO: when the video is online, delete the note below and replace VIDEO_ID with the code
+after "watch?v=" in its YouTube address. Then remove the comment markers around the video block.
+
+::: {.video-wrap}
+<iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" title="Africa Explained, Episode 1" allowfullscreen loading="lazy"></iframe>
+:::
+-->
+
+::: {.placeholder-note}
+The video will appear here once it is published.
+:::
+
+## Coming next
+
+- **Data for Decisions**: a methods series on analysing DHS data, from opening the files to provincial maps, using the free template on the [Teaching](teaching.qmd) page.

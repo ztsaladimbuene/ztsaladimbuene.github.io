@@ -1,0 +1,49 @@
+---
+title: "Teaching"
+description: "Courses, supervision and free teaching resources."
+---
+
+I teach at the School of Population and Development Sciences (École Supérieure de Planification et de Développement, ESPD), University of Kinshasa, and have also taught at the University of Ottawa and the Université de Montréal. My aim is that students leave able to analyse real survey data themselves, from the raw files to a reproducible report.
+
+## Courses at the University of Kinshasa
+
+::: {.cards}
+::: {.card-box}
+### Applied mathematics and statistics
+Master 1. Probability, inference and regression for population sciences.
+<!-- TODO: add a link to the syllabus or slides -->
+:::
+::: {.card-box}
+### Demographic analysis
+Rates, standardisation, life tables, fertility and mortality measures, and decomposition.
+:::
+::: {.card-box}
+### Sampling: theory and practice
+Survey design, weights, clusters and strata, and design-based estimation with DHS and MICS data.
+:::
+:::
+
+## Supervision
+
+I supervise Master's and doctoral students in demography and population health. Prospective students working on fertility, child health or subnational analysis with DHS, MICS or census data are welcome to write to me with a one-page research idea.
+
+## Free resources
+
+::: {.cards}
+::: {.card-box}
+### DHS subnational analysis template
+A ready-to-use Quarto and R project that turns a DHS survey into province-level estimates, maps and a Word/PDF report, with a quick-start guide and a beginner's guide to GitHub.
+<!-- TODO: replace with the GitHub or Zenodo link once public -->
+*Download link coming soon.*
+:::
+::: {.card-box}
+### Video tutorials
+Short explainers and methods tutorials on my YouTube channel. [See the videos](videos.qmd)
+:::
+:::
+
+## Capacity building
+
+- **AfRes-Data programme (2022–2024)**: co-designed a capacity-building programme on research and data use for African population scientists; designed its mentorship component and trained the mentors.
+- **Research Data Centres, Statistics Canada**: supported training schools for researchers using census and survey microdata.
+- **Short courses on request**: survey analysis in R, spatial analysis and reproducible reporting with Quarto, online or on site, in French or English. [Get in touch](consulting.qmd)
