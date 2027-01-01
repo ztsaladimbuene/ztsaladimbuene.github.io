@@ -5,8 +5,7 @@ title-block-style: none
 ---
 
 ::: {.hero}
-<!-- À FAIRE : remplacer images/profile.svg par votre photo (carrée, au moins 400 × 400 px) -->
-![](images/profile.svg){fig-alt="Portrait de Zacharie Tsala Dimbuene"}
+![](images/profile.jpg){fig-alt="Portrait de Zacharie Tsala Dimbuene"}
 
 ::: {.intro}
 # Zacharie Tsala Dimbuene, PhD

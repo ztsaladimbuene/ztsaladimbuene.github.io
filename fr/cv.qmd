@@ -3,10 +3,9 @@ title: "Curriculum vitae"
 description: "Formation, postes, services à la profession et publications choisies."
 ---
 
-<!-- À FAIRE : déposer les CV PDF dans files/cv/ sous ces noms, puis retirer les marques de commentaire
 [Télécharger le CV (français, PDF)](../files/cv/CV_Tsala_Dimbuene_FR.pdf){.btn .btn-primary}
 [Download CV (English, PDF)](../files/cv/CV_Tsala_Dimbuene_EN.pdf){.btn .btn-outline-primary}
--->
+
 
 ## Poste actuel
 

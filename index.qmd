@@ -5,8 +5,7 @@ title-block-style: none
 ---
 
 ::: {.hero}
-<!-- TODO: replace images/profile.svg with your photo (square, at least 400 × 400 px), e.g. images/profile.jpg, and change the line below -->
-![](images/profile.svg){fig-alt="Portrait of Zacharie Tsala Dimbuene"}
+![](images/profile.jpg){fig-alt="Portrait of Zacharie Tsala Dimbuene"}
 
 ::: {.intro}
 # Zacharie Tsala Dimbuene, PhD

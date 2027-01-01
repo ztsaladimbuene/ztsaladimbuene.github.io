@@ -3,10 +3,9 @@ title: "Curriculum vitae"
 description: "Education, positions, service and selected publications."
 ---
 
-<!-- TODO: put your CV PDFs in files/cv/ under these names, then remove the comment markers
 [Download CV (English, PDF)](files/cv/CV_Tsala_Dimbuene_EN.pdf){.btn .btn-primary}
 [Télécharger le CV (français, PDF)](files/cv/CV_Tsala_Dimbuene_FR.pdf){.btn .btn-outline-primary}
--->
+
 
 ## Current position
 
